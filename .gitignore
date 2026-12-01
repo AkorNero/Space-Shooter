@@ -1,0 +1,32 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Builds
+/[Bb]uild/
+/[Bb]uilds/
+/game-folder/
+*.apk
+*.aab
+*.unitypackage
+
+# IDE and generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Android signing keys
+*.keystore
+*.jks
